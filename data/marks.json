@@ -1,6 +1,6 @@
 {
  "user_id": "242876980",
- "fetched_at": "2026-11-18 05:01",
+ "fetched_at": "2026-11-27 05:40",
  "items": [
   {
    "id": "34952486",
@@ -5888,6 +5888,17 @@
    "comment": "太帅了"
   },
   {
+   "id": "36497571",
+   "category": "book",
+   "status": "collect",
+   "title": "沉默",
+   "url": "https://book.douban.com/subject/36497571/",
+   "rating": 4,
+   "date": "2026-11-26",
+   "intro": "[日]远藤周作 / 李盈春 / 南海出版公司 / 2023-10-1 / 59",
+   "comment": "无功无过，意料之中"
+  },
+  {
    "id": "26905155",
    "category": "book",
    "status": "collect",
@@ -10989,17 +11000,6 @@
    "rating": null,
    "date": "2025-05-12",
    "intro": "[西班牙] 哈维尔·马里亚斯 / 周钦 / 南海出版公司 / 2023-1 / 68.00",
-   "comment": ""
-  },
-  {
-   "id": "36497571",
-   "category": "book",
-   "status": "wish",
-   "title": "沉默",
-   "url": "https://book.douban.com/subject/36497571/",
-   "rating": null,
-   "date": "2025-05-12",
-   "intro": "[日]远藤周作 / 李盈春 / 南海出版公司 / 2023-10-1 / 59",
    "comment": ""
   },
   {
