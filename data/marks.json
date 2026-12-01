@@ -1,6 +1,6 @@
 {
  "user_id": "242876980",
- "fetched_at": "2026-11-28 05:25",
+ "fetched_at": "2026-12-01 10:26",
  "items": [
   {
    "id": "34952486",
@@ -5888,6 +5888,17 @@
    "comment": "太帅了"
   },
   {
+   "id": "36358076",
+   "category": "book",
+   "status": "collect",
+   "title": "多多的诗",
+   "url": "https://book.douban.com/subject/36358076/",
+   "rating": 4,
+   "date": "2026-12-01",
+   "intro": "多多 / 人民文学出版社 / 2023-3 / 52.00元",
+   "comment": "高中没读懂，偶然在书架上翻出读完。感觉是一些朦胧诗向语言更深处的演化和探索。词语、书写、言说、黑暗、死亡等主题。一种趋向语言极限的阅读体验。想到策兰。有几首特别喜欢，可惜读的太碎片，难以进入状态，大多数没读懂。这似乎也并非最好的选本。择日换一本再读。"
+  },
+  {
    "id": "36497571",
    "category": "book",
    "status": "collect",
@@ -9350,6 +9361,17 @@
    "rating": 5,
    "date": "2021-08-15",
    "intro": "[英] 威廉·萨默塞特·毛姆 / 徐淳刚 / 浙江文艺出版社 / 2017-1-1 / 39.80元",
+   "comment": ""
+  },
+  {
+   "id": "1277193",
+   "category": "book",
+   "status": "wish",
+   "title": "多多诗选",
+   "url": "https://book.douban.com/subject/1277193/",
+   "rating": null,
+   "date": "2026-12-01",
+   "intro": "多多 / 花城出版社 / 2005-1 / 22.00元",
    "comment": ""
   },
   {
@@ -13566,6 +13588,17 @@
    "comment": ""
   },
   {
+   "id": "35695913",
+   "category": "book",
+   "status": "do",
+   "title": "城邦之谜",
+   "url": "https://book.douban.com/subject/35695913/",
+   "rating": null,
+   "date": "2026-12-01",
+   "intro": "杜绿绿 / 上海教育出版社有限公司 / 2021-11 / 39.8",
+   "comment": ""
+  },
+  {
    "id": "10809021",
    "category": "book",
    "status": "do",
@@ -13728,17 +13761,6 @@
    "rating": null,
    "date": "2023-11-09",
    "intro": "[德] 卡尔·雅斯贝斯 / 王德峰 / 上海译文出版社 / 2013-4 / CNY 30.00",
-   "comment": ""
-  },
-  {
-   "id": "36358076",
-   "category": "book",
-   "status": "do",
-   "title": "多多的诗",
-   "url": "https://book.douban.com/subject/36358076/",
-   "rating": null,
-   "date": "2023-11-09",
-   "intro": "多多 / 人民文学出版社 / 2023-3 / 52.00元",
    "comment": ""
   },
   {
