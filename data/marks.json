@@ -1,6 +1,6 @@
 {
  "user_id": "242876980",
- "fetched_at": "2026-12-03 15:41",
+ "fetched_at": "2026-12-04 16:00",
  "items": [
   {
    "id": "34952486",
@@ -9540,17 +9540,6 @@
    "comment": ""
   },
   {
-   "id": "37345147",
-   "category": "book",
-   "status": "wish",
-   "title": "Flesh",
-   "url": "https://book.douban.com/subject/37345147/",
-   "rating": null,
-   "date": "2026-10-11",
-   "intro": "David Szalay / Jonathan Cape / 2025-4-1 / USD 26.09",
-   "comment": ""
-  },
-  {
    "id": "38190173",
    "category": "book",
    "status": "wish",
@@ -9713,6 +9702,17 @@
    "rating": null,
    "date": "2026-07-18",
    "intro": "[法] 皮埃尔·布尔迪厄（Pierre Bourdieu） / 刘晖 / 中国人民大学出版社 / 2017-1 / 38.00",
+   "comment": ""
+  },
+  {
+   "id": "37345147",
+   "category": "book",
+   "status": "wish",
+   "title": "Flesh",
+   "url": "https://book.douban.com/subject/37345147/",
+   "rating": null,
+   "date": "2026-10-11",
+   "intro": "David Szalay / Jonathan Cape / 2025-4-1 / USD 26.09",
    "comment": ""
   },
   {
