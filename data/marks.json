@@ -1,6 +1,6 @@
 {
  "user_id": "242876980",
- "fetched_at": "2026-12-06 15:44",
+ "fetched_at": "2026-12-08 10:13",
  "items": [
   {
    "id": "34952486",
@@ -9617,17 +9617,6 @@
    "comment": ""
   },
   {
-   "id": "35789680",
-   "category": "book",
-   "status": "wish",
-   "title": "半夜待雪喊我",
-   "url": "https://book.douban.com/subject/35789680/",
-   "rating": null,
-   "date": "2026-08-24",
-   "intro": "廖伟棠 / 上海三联书店 / 2022-5 / 68.00",
-   "comment": ""
-  },
-  {
    "id": "34868504",
    "category": "book",
    "status": "wish",
@@ -9705,17 +9694,6 @@
    "comment": ""
   },
   {
-   "id": "37345147",
-   "category": "book",
-   "status": "wish",
-   "title": "Flesh",
-   "url": "https://book.douban.com/subject/37345147/",
-   "rating": null,
-   "date": "2026-10-11",
-   "intro": "David Szalay / Jonathan Cape / 2025-4-1 / USD 26.09",
-   "comment": ""
-  },
-  {
    "id": "3993162",
    "category": "book",
    "status": "wish",
@@ -9724,6 +9702,28 @@
    "rating": null,
    "date": "2026-06-17",
    "intro": "约瑟夫·布罗茨基 / 黄灿然 / 副本制作 / 2008-6-2 / 供学术研究与内部交流",
+   "comment": ""
+  },
+  {
+   "id": "35789680",
+   "category": "book",
+   "status": "wish",
+   "title": "半夜待雪喊我",
+   "url": "https://book.douban.com/subject/35789680/",
+   "rating": null,
+   "date": "2026-08-24",
+   "intro": "廖伟棠 / 上海三联书店 / 2022-5 / 68.00",
+   "comment": ""
+  },
+  {
+   "id": "37345147",
+   "category": "book",
+   "status": "wish",
+   "title": "Flesh",
+   "url": "https://book.douban.com/subject/37345147/",
+   "rating": null,
+   "date": "2026-10-11",
+   "intro": "David Szalay / Jonathan Cape / 2025-4-1 / USD 26.09",
    "comment": ""
   },
   {
@@ -13608,6 +13608,17 @@
    "date": "2021-08-20",
    "intro": "[日] 东野圭吾 / 李盈春 / 南海出版公司 / 2014-5 / 39.50元",
    "comment": ""
+  },
+  {
+   "id": "35789680",
+   "category": "book",
+   "status": "do",
+   "title": "半夜待雪喊我",
+   "url": "https://book.douban.com/subject/35789680/",
+   "rating": 5,
+   "date": "2026-12-08",
+   "intro": "廖伟棠 / 上海三联书店 / 2022-5 / 68.00",
+   "comment": "🥹🥹"
   },
   {
    "id": "10809021",
