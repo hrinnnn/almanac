@@ -1,6 +1,6 @@
 {
  "user_id": "242876980",
- "fetched_at": "2026-12-08 10:13",
+ "fetched_at": "2026-12-12 17:43",
  "items": [
   {
    "id": "34952486",
@@ -9375,6 +9375,17 @@
    "comment": ""
   },
   {
+   "id": "37279279",
+   "category": "book",
+   "status": "wish",
+   "title": "蛇结",
+   "url": "https://book.douban.com/subject/37279279/",
+   "rating": null,
+   "date": "2026-12-12",
+   "intro": "[法] 弗朗索瓦·莫里亚克 / 顾琪静 / 四川文艺出版社 / 2025-4 / 58.00元",
+   "comment": ""
+  },
+  {
    "id": "2042063",
    "category": "book",
    "status": "wish",
@@ -9705,28 +9716,6 @@
    "comment": ""
   },
   {
-   "id": "35789680",
-   "category": "book",
-   "status": "wish",
-   "title": "半夜待雪喊我",
-   "url": "https://book.douban.com/subject/35789680/",
-   "rating": null,
-   "date": "2026-08-24",
-   "intro": "廖伟棠 / 上海三联书店 / 2022-5 / 68.00",
-   "comment": ""
-  },
-  {
-   "id": "37345147",
-   "category": "book",
-   "status": "wish",
-   "title": "Flesh",
-   "url": "https://book.douban.com/subject/37345147/",
-   "rating": null,
-   "date": "2026-10-11",
-   "intro": "David Szalay / Jonathan Cape / 2025-4-1 / USD 26.09",
-   "comment": ""
-  },
-  {
    "id": "1028201",
    "category": "book",
    "status": "wish",
@@ -10044,6 +10033,28 @@
    "date": "2026-01-03",
    "intro": "Donald E. Knuth / Addison-Wesley Professional / 1998-10-15 / USD 199.99",
    "comment": "说不想读是假的，说会去读也是假的"
+  },
+  {
+   "id": "35789680",
+   "category": "book",
+   "status": "wish",
+   "title": "半夜待雪喊我",
+   "url": "https://book.douban.com/subject/35789680/",
+   "rating": null,
+   "date": "2026-08-24",
+   "intro": "廖伟棠 / 上海三联书店 / 2022-5 / 68.00",
+   "comment": ""
+  },
+  {
+   "id": "37345147",
+   "category": "book",
+   "status": "wish",
+   "title": "Flesh",
+   "url": "https://book.douban.com/subject/37345147/",
+   "rating": null,
+   "date": "2026-10-11",
+   "intro": "David Szalay / Jonathan Cape / 2025-4-1 / USD 26.09",
+   "comment": ""
   },
   {
    "id": "25836270",
@@ -13916,6 +13927,17 @@
    "date": "2021-08-22",
    "intro": "【美】克莱伯恩·卡森 / 徐菡 / 中国人民大学出版社 / 2020-4 / 59",
    "comment": ""
+  },
+  {
+   "id": "1467579",
+   "category": "music",
+   "status": "collect",
+   "title": "The Blues and the Abstract Truth",
+   "url": "https://music.douban.com/subject/1467579/",
+   "rating": 5,
+   "date": "2026-12-12",
+   "intro": "Freddie Hubbard,Eric Dolphy,Oliver Nelson,George Barrow,Bill Evans,Paul Chambers,Roy Haynes / 1961 / 专辑 / 黑胶 / 爵士",
+   "comment": "十分对胃口。累的时候最适合听爵士"
   },
   {
    "id": "1431854",
