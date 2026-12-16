@@ -1,7 +1,18 @@
 {
  "user_id": "242876980",
- "fetched_at": "2026-12-15 22:04",
+ "fetched_at": "2026-12-16 16:40",
  "items": [
+  {
+   "id": "10477598",
+   "category": "movie",
+   "status": "collect",
+   "title": "罗小黑战记",
+   "url": "https://movie.douban.com/subject/10477598/",
+   "rating": null,
+   "date": "2026-12-16",
+   "intro": "2011-03-18(中国大陆) / 山新 / 皇贞季 / 琪琪 / 桃宝 / 叮当 / 图特哈蒙 / 藤新 / 宝木中阳 / 李铫 / 艾索 / 中国大陆 / 木头 / 5分钟 / 剧情 / 喜剧 / 动作 / 动画 / 奇幻 / 木头 MTJJ / 汉语普通话",
+   "comment": ""
+  },
   {
    "id": "34952486",
    "category": "movie",
