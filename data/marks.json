@@ -1,6 +1,6 @@
 {
  "user_id": "242876980",
- "fetched_at": "2026-12-16 16:40",
+ "fetched_at": "2026-12-20 20:31",
  "items": [
   {
    "id": "10477598",
@@ -17304,6 +17304,17 @@
    "date": "2023-05-27",
    "intro": "Yes / 2023-05-19 / 专辑 / CD / 摇滚",
    "comment": "？，诈尸了"
+  },
+  {
+   "id": "1867903",
+   "category": "music",
+   "status": "do",
+   "title": "Schubert: Symphonies 8 & 9",
+   "url": "https://music.douban.com/subject/1867903/",
+   "rating": 5,
+   "date": "2026-12-20",
+   "intro": "Günter Wand,Berlin Philharmoniker / 1995-08-25 / Import / Audio CD / 古典",
+   "comment": ""
   },
   {
    "id": "34513210",
