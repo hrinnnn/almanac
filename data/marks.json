@@ -1,6 +1,6 @@
 {
  "user_id": "242876980",
- "fetched_at": "2026-12-31 14:40",
+ "fetched_at": "2027-01-02 14:39",
  "items": [
   {
    "id": "10477598",
@@ -13951,6 +13951,17 @@
    "comment": ""
   },
   {
+   "id": "1433123",
+   "category": "music",
+   "status": "collect",
+   "title": "Début Recital / Martha Argerich",
+   "url": "https://music.douban.com/subject/1433123/",
+   "rating": 4,
+   "date": "2027-01-02",
+   "intro": "Johannes Brahms,Fryderyk Chopin,Franz Liszt,Sergey Prokofiev,Maurice Ravel,Martha Argerich / 1996-01-23 / 专辑 / CD / 古典",
+   "comment": "弹的很nb，选曲没那么喜欢"
+  },
+  {
    "id": "6959718",
    "category": "music",
    "status": "collect",
@@ -17401,7 +17412,7 @@
    "url": "https://music.douban.com/subject/1810491/",
    "rating": 5,
    "date": "2024-07-03",
-   "intro": "Herbie Hancock / 1983 / Original recording reissued / Original recording remastered / Audio CD / 爵士",
+   "intro": "Herbie Hancock / 1983-08-01 / Original recording reissued / Original recording remastered / Audio CD / 爵士",
    "comment": ""
   },
   {
